@@ -7,7 +7,8 @@ import { ContextualFloatingButton } from 'seed-design/ui/contextual-floating-but
 import { AppBar } from './components/AppBar'
 import { BottomNav } from './components/BottomNav'
 import { ProductCard } from './components/ProductCard'
-import { CATEGORIES, PRODUCTS } from './data/products'
+import { ProductDetail } from './components/ProductDetail'
+import { CATEGORIES, PRODUCTS, type Product } from './data/products'
 
 const Frame = styled.div`
   position: relative;
@@ -50,9 +51,18 @@ const ALL = '전체'
 export default function App() {
   const [category, setCategory] = useState(ALL)
   const [activeTab, setActiveTab] = useState('home')
+  const [selectedProduct, setSelectedProduct] = useState<Product | null>(null)
 
   const products =
     category === ALL ? PRODUCTS : PRODUCTS.filter((product) => product.category === category)
+
+  if (selectedProduct) {
+    return (
+      <Frame>
+        <ProductDetail product={selectedProduct} onBack={() => setSelectedProduct(null)} />
+      </Frame>
+    )
+  }
 
   return (
     <Frame>
@@ -71,7 +81,13 @@ export default function App() {
       </CategoryBar>
       <Feed>
         {products.length > 0 ? (
-          products.map((product) => <ProductCard key={product.id} product={product} />)
+          products.map((product) => (
+            <ProductCard
+              key={product.id}
+              product={product}
+              onClick={() => setSelectedProduct(product)}
+            />
+          ))
         ) : (
           <EmptyMessage>등록된 매물이 없어요.</EmptyMessage>
         )}

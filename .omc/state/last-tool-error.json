@@ -1,7 +1,0 @@
-{
-  "tool_name": "Bash",
-  "tool_input_preview": "{\"command\":\"SHOT=/tmp/claude-1000/-home-osohyun-daangn-service/cffd7666-9ae6-4fa7-9482-0909d0c69661/scratchpad/feed.png; ~/.cache/ms-playwright/chromium_headless_shell-1228/chrome-linux/headless_shell...",
-  "error": "Exit code 2\n/bin/bash: line 1: /home/osohyun/.cache/ms-playwright/chromium_headless_shell-1228/chrome-linux/headless_shell: No such file or directory\nls: cannot access '/tmp/claude-1000/-home-osohyun-daangn-service/cffd7666-9ae6-4fa7-9482-0909d0c69661/scratchpad/feed.png': No such file or directory",
-  "timestamp": "2026-07-24T05:23:08.906Z",
-  "retry_count": 3
-}

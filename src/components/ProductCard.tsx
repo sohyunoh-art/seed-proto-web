@@ -85,9 +85,14 @@ const Reaction = styled.span`
   gap: 2px;
 `
 
-export function ProductCard({ product }: { product: Product }) {
+interface ProductCardProps {
+  product: Product
+  onClick: () => void
+}
+
+export function ProductCard({ product, onClick }: ProductCardProps) {
   return (
-    <Card>
+    <Card onClick={onClick}>
       <Thumbnail gradient={product.gradient} aria-hidden>
         {product.emoji}
       </Thumbnail>
