@@ -1,0 +1,50 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create *)",
+      "Bash(npm install *)",
+      "Bash(npx @seed-design/cli@latest add ui:action-button ui:text-field ui:top-navigation)",
+      "Bash(npx @seed-design/cli@latest add ui:action-button ui:text-field)",
+      "Bash(npm run *)",
+      "Bash(npx -y skills add https://github.com/daangn/seed-design --skill seed-design -y)",
+      "Bash(npm ls *)",
+      "Bash(npm uninstall *)",
+      "Bash(timeout 12 npx vite --port 5199)",
+      "Bash(curl -s http://localhost:5199/)",
+      "Bash(curl -s -o /dev/null -w \"main.tsx: %{http_code}\\\\n\" http://localhost:5199/src/main.tsx)",
+      "Bash(wait)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5173/)",
+      "Bash(curl -s -o /dev/null -w \"page: %{http_code}\\\\n\" http://localhost:5173/)",
+      "Bash(curl -s http://localhost:5173/src/App.tsx)",
+      "Bash(pkill -f \"vite --port 5173\")",
+      "Bash(npx @seed-design/cli@latest compat --all)",
+      "mcp__plugin_oh-my-claudecode_t__session_search",
+      "mcp__seed-docs__list_docs",
+      "mcp__seed-docs__get_doc",
+      "Bash(npx *)",
+      "mcp__seed-docs__search_icons",
+      "Bash(node -e \"const m=require\\('@karrotmarket/react-monochrome-icon'\\); const names=Object.keys\\(m\\); console.log\\(names.length\\); console.log\\(names.filter\\(n=>/Magnif|Bell|ChevronDown|Plus|House|Chat|Person|Newspaper|Heart|Search/i.test\\(n\\)\\).join\\('\\\\n'\\)\\)\")",
+      "Bash(node -e \"const m=require\\('@karrotmarket/react-monochrome-icon'\\); const names=Object.keys\\(m\\); console.log\\(names.filter\\(n=>/^IconPlus|Person\\(Line|Fill\\)|Newspaper|Chatbubble2|PaperplaneFill|Community|Location|^IconChatbubble/i.test\\(n\\)\\).join\\('\\\\n'\\)\\)\")",
+      "Bash(node -e \"const m=require\\('@karrotmarket/react-monochrome-icon'\\); const names=Object.keys\\(m\\); console.log\\(names.filter\\(n=>/Chatbubble|News|Feed|Article|Document\\(Line|Fill\\)/i.test\\(n\\)\\).join\\('\\\\n'\\)\\)\")",
+      "Bash(chromium-cli --session feed)",
+      "Bash(node -e \"require\\('playwright'\\); console.log\\('playwright ok'\\)\")",
+      "Read(//home/osohyun/.cache/ms-playwright/**)",
+      "Bash(~/.cache/ms-playwright/chromium_headless_shell-1228/chrome-linux/headless_shell --no-sandbox --disable-gpu --screenshot=/tmp/claude-1000/-home-osohyun-daangn-service/cffd7666-9ae6-4fa7-9482-0909d0c69661/scratchpad/feed.png --window-size=420,860 --hide-scrollbars --virtual-time-budget=5000 http://localhost:5173)",
+      "Bash(~/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell --no-sandbox --disable-gpu --screenshot=/tmp/claude-1000/-home-osohyun-daangn-service/cffd7666-9ae6-4fa7-9482-0909d0c69661/scratchpad/feed.png --window-size=420,860 --hide-scrollbars --virtual-time-budget=8000 http://localhost:5173)",
+      "Bash(node *)",
+      "Bash(git config *)",
+      "Bash(gh auth *)",
+      "Bash(git init *)",
+      "Bash(git remote *)",
+      "Bash(git fetch *)",
+      "Bash(git ls-remote *)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)",
+      "Bash(git push *)"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "seed-docs",
+    "seed-design-figma"
+  ]
+}

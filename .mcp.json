@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "seed-docs": {
+      "command": "npx",
+      "args": ["-y", "@seed-design/docs-mcp"]
+    },
+    "seed-design-figma": {
+      "command": "npx",
+      "args": ["-y", "@seed-design/mcp@latest"],
+      "env": {
+        "FIGMA_PERSONAL_ACCESS_TOKEN": "${FIGMA_PERSONAL_ACCESS_TOKEN}"
+      }
+    }
+  }
+}

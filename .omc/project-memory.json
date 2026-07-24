@@ -1,0 +1,166 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1784870041874,
+  "projectRoot": "/home/osohyun/daangn-service",
+  "techStack": {
+    "languages": [
+      {
+        "name": "JavaScript/TypeScript",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "package.json"
+        ]
+      },
+      {
+        "name": "TypeScript",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "tsconfig.json"
+        ]
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "react",
+        "version": "19.2.7",
+        "category": "frontend"
+      },
+      {
+        "name": "react-dom",
+        "version": "19.2.7",
+        "category": "frontend"
+      },
+      {
+        "name": "vite",
+        "version": "8.1.1",
+        "category": "build"
+      }
+    ],
+    "packageManager": "npm",
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": "npm run build 2>&1 | tail -20",
+    "testCommand": null,
+    "lintCommand": "npm run lint",
+    "devCommand": "npm run dev",
+    "scripts": {
+      "dev": "vite",
+      "build": "tsc -b && vite build",
+      "lint": "oxlint",
+      "preview": "vite preview"
+    }
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "public",
+      "src"
+    ],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "dist": {
+      "path": "dist",
+      "purpose": "Distribution/build output",
+      "fileCount": 2,
+      "lastAccessed": 1784870041865,
+      "keyFiles": [
+        "favicon.svg",
+        "index.html"
+      ]
+    },
+    "public": {
+      "path": "public",
+      "purpose": "Public files",
+      "fileCount": 1,
+      "lastAccessed": 1784870041866,
+      "keyFiles": [
+        "favicon.svg"
+      ]
+    },
+    "seed-design": {
+      "path": "seed-design",
+      "purpose": null,
+      "fileCount": 0,
+      "lastAccessed": 1784870041869,
+      "keyFiles": []
+    },
+    "src": {
+      "path": "src",
+      "purpose": "Source code",
+      "fileCount": 2,
+      "lastAccessed": 1784870041871,
+      "keyFiles": [
+        "App.tsx",
+        "main.tsx"
+      ]
+    },
+    "dist/assets": {
+      "path": "dist/assets",
+      "purpose": "Static assets",
+      "fileCount": 2,
+      "lastAccessed": 1784870041871,
+      "keyFiles": [
+        "index-5AwcFom6.js",
+        "index-ltYwoniI.css"
+      ]
+    },
+    "src/assets": {
+      "path": "src/assets",
+      "purpose": "Static assets",
+      "fileCount": 0,
+      "lastAccessed": 1784870041872,
+      "keyFiles": []
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "src/App.tsx",
+      "accessCount": 2,
+      "lastAccessed": 1784870490714,
+      "type": "file"
+    },
+    {
+      "path": ".claude/skills/seed-design/references/components.md",
+      "accessCount": 1,
+      "lastAccessed": 1784870221738,
+      "type": "file"
+    },
+    {
+      "path": "src/data/products.ts",
+      "accessCount": 1,
+      "lastAccessed": 1784870417035,
+      "type": "file"
+    },
+    {
+      "path": "src/components/AppBar.tsx",
+      "accessCount": 1,
+      "lastAccessed": 1784870426095,
+      "type": "file"
+    },
+    {
+      "path": "src/components/ProductCard.tsx",
+      "accessCount": 1,
+      "lastAccessed": 1784870435718,
+      "type": "file"
+    },
+    {
+      "path": "src/components/BottomNav.tsx",
+      "accessCount": 1,
+      "lastAccessed": 1784870446572,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}
